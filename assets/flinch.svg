@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="flinch: a human pointer path curves, an AI agent's path jumps between points">
+<style>
+.s{font-family:ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif} .m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
+@keyframes scan{from{transform:translateX(0)}to{transform:translateX(var(--d))}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+.scan{animation:scan 7s cubic-bezier(.45,0,.55,1) infinite alternate}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@media (prefers-reduced-motion: reduce){.scan,.pulse{animation:none}}
+</style>
+<rect width="600" height="340" rx="12" fill="#111214"/>
+<text x="32" y="48" class="m" font-size="17" fill="#8b8a85">flinch</text>
+<text x="32" y="88" class="s" font-size="30" font-weight="600" fill="#ece7dc" letter-spacing="-.4">Telling agents from people</text>
+<path d="M58.9,288.4 L65.0,290.0 L69.1,292.2 L77.9,294.8 L82.6,293.4 L87.1,294.3 L91.1,294.2 L96.6,297.8 L104.5,297.5 L109.7,295.0 L113.2,296.4 L120.3,296.8 L126.2,293.0 L130.5,294.4 L135.5,291.2 L140.8,289.5 L148.0,290.9 L151.9,286.8 L158.7,285.8 L164.0,284.6 L167.9,280.4 L173.7,277.7 L177.3,274.3 L185.3,270.2 L187.6,269.3 L194.0,265.5 L200.1,261.2 L207.6,256.9 L210.7,253.2 L216.9,249.6 L221.2,247.6 L226.5,242.8 L234.2,237.0 L236.2,233.4 L244.4,230.9 L247.7,225.7 L252.9,222.2 L257.7,219.2 L266.5,216.3 L271.3,212.5 L273.8,206.0 L283.0,204.3 L286.2,201.4 L292.4,197.5 L296.5,191.7 L302.5,188.3 L307.6,188.6 L312.8,181.9 L317.1,179.8 L325.4,178.0 L328.8,174.5 L337.0,173.6 L339.3,170.0 L344.1,168.4 L351.9,166.5 L354.8,166.2 L361.0,166.6 L365.9,163.3 L373.9,161.5 L380.2,160.5 L382.6,159.0 L387.1,158.0 L393.4,158.8 L401.1,156.3 L403.3,154.3 L409.5,153.3 L414.9,155.0 L419.9,150.8 L428.5,152.0 L434.1,150.5 L439.1,150.5 L444.1,150.0 L448.3,146.4 L452.6,148.5 L460.7,147.6 L463.8,145.4 L471.1,144.2 L476.5,142.5 L481.3,141.9 L485.1,141.5 L493.3,136.8 L498.7,138.9 L502.9,133.8 L509.2,132.7 L514.9,133.4 L516.7,130.0 L524.4,130.2 L530.2,130.2 L533.5,125.1 L541.7,123.8" fill="none" stroke="#ece7dc" stroke-width="1.6" opacity=".75"/><path d="M60,290 L220,290 L220,180 L400,180 L540,120" fill="none" stroke="#ff5a36" stroke-width="1.6" stroke-dasharray="5 6"/><circle cx="60" cy="290" r="4.5" fill="#ff5a36"/><circle cx="220" cy="290" r="4.5" fill="#ff5a36"/><circle cx="220" cy="180" r="4.5" fill="#ff5a36"/><circle cx="400" cy="180" r="4.5" fill="#ff5a36"/><circle cx="540" cy="120" r="4.5" fill="#ff5a36"/><text x="470" y="236" class="s" font-size="17" fill="#ece7dc">a person</text><text x="250" y="168" class="s" font-size="17" fill="#ff5a36">an agent</text><text x="32" y="322" class="s" font-size="17" fill="#8b8a85">Same task, two pointer traces.</text>
+</svg>
