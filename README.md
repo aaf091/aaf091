@@ -14,9 +14,9 @@ I'm a new-grad engineer (MS Computer Engineering, NYU Tandon, 2026) looking for 
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/aaf091/good-noise"><img src="assets/silsila.svg" width="100%" alt="Silsila results chart"></a>
+<a href="https://github.com/aaf091/good-noise/tree/ensemble-attack"><img src="assets/silsila.svg" width="100%" alt="Silsila results chart"></a>
 
-**[good-noise / Silsila](https://github.com/aaf091/good-noise)**<br>
+**[good-noise / Silsila](https://github.com/aaf091/good-noise/tree/ensemble-attack)**<br>
 A web service that adds adversarial noise to creators' audio so voice-cloning models can't copy the voice. It runs one ensemble attack against ECAPA-TDNN, x-vector and WavLM at the same time, with exact SNR budgets. In my tests on real zero-shot XTTS-v2 clones, it beat equally loud random noise on every held-out judge. It runs on Modal GPUs.
 
 <sub>Python, PyTorch, SpeechBrain, Coqui XTTS, Modal</sub>
